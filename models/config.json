@@ -1,0 +1,5 @@
+{
+    "maxlen": 58,
+    "vocab_size": 20001,
+    "embedding_dim": 100
+}
